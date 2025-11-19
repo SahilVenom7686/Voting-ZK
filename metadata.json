@@ -1,0 +1,5 @@
+{
+  "name": "ZK-Vote: A Secure Blockchain Voting dApp",
+  "description": "A decentralized voting application built on React, featuring a commit-reveal scheme and Merkle Tree whitelisting for enhanced security and voter privacy on the Sepolia testnet.",
+  "requestFramePermissions": []
+}
